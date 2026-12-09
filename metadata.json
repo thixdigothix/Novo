@@ -1,0 +1,6 @@
+{
+  "name": "BitaZero — Novo Link",
+  "description": "Página de redirecionamento oficial para o novo endereço bitazero.online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
